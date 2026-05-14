@@ -1,0 +1,9 @@
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[project]
+name = "ai-media-assistant"
+version = "0.1.0"
+description = "Single-platform AI media assistant for text/image/video/voice workflows"
+requires-python = ">=3.10"
